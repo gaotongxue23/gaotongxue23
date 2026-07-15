@@ -1,0 +1,17 @@
+<svg width="1280" height="118" viewBox="0 0 1280 118" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="wave" x1="0" y1="60" x2="1280" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#35D0FF" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#35D0FF"/>
+      <stop offset="0.55" stop-color="#8B5CF6"/>
+      <stop offset="0.8" stop-color="#EC4899"/>
+      <stop offset="1" stop-color="#EC4899" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-200%" width="300%" height="500%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path d="M0 58H166L190 34L217 82L249 48L282 58H455L481 42L510 72L544 58H733L758 28L790 88L826 58H1004L1027 45L1054 70L1084 58H1280" stroke="url(#wave)" stroke-width="2" filter="url(#glow)"/>
+  <text x="640" y="108" text-anchor="middle" fill="#8B949E" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="3.2">BUILD WHAT FINISHES THE WORK</text>
+</svg>
